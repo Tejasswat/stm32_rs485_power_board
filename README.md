@@ -90,16 +90,13 @@ stm32-rs485-power-board/
 ## Preview
 
 ### PCB Layout
-
-See `docs/pcb_layout.png`
+![PCB Layout](docs/pcb_layout.png)
 
 ### 3D View
-
-See `docs/pcb_Sensor_interface_board.jpg`
+![3D View](docs/pcb_Sensor_interface_board.jpg)
 
 ### Schematic
-
-See `docs/schematic.png`
+![Schematic](docs/schematic.png)
 
 ---
 
